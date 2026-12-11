@@ -27,12 +27,3 @@ Examined seasonal trends by grouping reviews by release month and year and plott
 Tracked player activity by plotting average and peak monthly player counts for Counter-Strike: Global Offensive.
 Compared review sentiment for an individual game (Stardew Valley) using positive versus negative review counts.
 Ran an Elden Ring case study covering global achievement completion rates, boss health points, and the number of bosses per region.
-
-Key Findings
-
-Replace these placeholders with your real results from the notebook.
-
-Most popular games: [Top 3 games by total reviews and approximate review counts]
-Seasonal pattern: [Which months show the highest review activity, and any trend across years]
-Player activity: [How Counter-Strike: Global Offensive average and peak players changed over time]
-Elden Ring: [Most and least commonly earned achievements, the boss with the highest health points, and the region with the most bosses]
